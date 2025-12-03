@@ -19,9 +19,13 @@ function storeTimes() {
 storeTimes();
 
 function updateBadge() {
-  const mins = Math.floor(timeLeft / 60).toString().padStart(2, '0');
-  const secs = (timeLeft % 60).toString().padStart(2, '0');
-  chrome.action.setBadgeText({ text: `${mins}:${secs}` });
+  if (isNaN(timeLeft) || timeLeft < 0) {
+    chrome.action.setBadgeText({ text: "" });
+    return;
+  }
+
+  const mins = Math.floor(timeLeft / 60).toString();
+  chrome.action.setBadgeText({ text: mins });
 }
 
 function setBadgeColor(color) {
