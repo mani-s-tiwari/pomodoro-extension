@@ -1,0 +1,100 @@
+/* Light Theme (default) */
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fefefe;
+  color: #333;
+  margin: 0;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  color: inherit;
+  margin-bottom: 1rem;
+}
+
+#timer {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 1rem 0;
+  color: #ff5555;
+}
+
+.controls {
+  display: flex;
+  gap: 1.2rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+button {
+  background-color: #f5f5f5;
+  border: none;
+  border-radius: 50%;
+  padding: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background-color: #eee;
+}
+
+svg {
+  width: 24px;
+  height: 24px;
+  fill: #333;
+}
+
+#mode-icon svg.break {
+  fill: #28a745;
+}
+
+#mode-icon svg.work {
+  fill: #ff5555;
+}
+
+#timer.work {
+  color: #ff5555;
+}
+
+#timer.break {
+  color: #28a745;
+}
+
+/* Dark Theme (auto applies based on system settings) */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #121212;
+    color: #f0f0f0;
+  }
+
+  .container {
+    background-color: #1e1e1e;
+    box-shadow: 0 12px 30px rgba(255, 255, 255, 0.05);
+  }
+
+  button {
+    background-color: #2a2a2a;
+  }
+
+  button:hover {
+    background-color: #3a3a3a;
+  }
+
+  svg {
+    fill: #f0f0f0;
+  }
+}
+
